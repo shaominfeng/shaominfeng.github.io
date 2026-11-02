@@ -6,7 +6,7 @@ Allen Shao 的个人主页：个人介绍 + 文章与项目两个入口。
 
 ## 结构
 
-- `/` — 首页：个人定位、项目与写作入口、最新写作、社区数据、时间线
+- `/` — 首页：一段总结、一个具体实现（企业 AI 平台三层）、写作的两个入口（系列 / 单篇）
 - `/work/` — 项目。内容整理中，先按 `PROJECT_SLOTS` 预留占位
 - `/blog/` — 写作，独立仓库部署（[blog](https://github.com/shaominfeng/blog)）
 - `/about/` — 个人介绍、技能与联系方式
@@ -18,7 +18,7 @@ Allen Shao 的个人主页：个人介绍 + 文章与项目两个入口。
 
 - [Astro](https://astro.build/) 静态站点
 - 自托管字体 + 原生 CSS，无 UI 框架
-- 构建时读取 GitHub API，展示真实的 stars / followers / repos
+- 构建时不请求任何外部接口，首页只读本仓库的文案
 - GitHub Pages 托管，无追踪脚本
 
 ## 本地开发
@@ -35,7 +35,6 @@ npm run preview
 - 项目数据：`src/data/projects.ts` —— 往 `PROJECTS` 里加对象即可生成卡片与详情页；数组为空时按 `PROJECT_SLOTS` 渲染占位卡片
 - 界面文案：`src/i18n/ui.ts` —— 中英文文案的唯一来源
 - 页面结构：`src/components/HomeView.astro`、`AboutView.astro`、`WorkView.astro` —— 中英文共用，按 `lang` 取文案
-- 时间线：`src/data/timeline.ts` —— 每条带 `en` 字段
 - 写作区：**不需要维护**，只有两个入口链接 + 一个跳转博客的链接，见 `src/components/HomeView.astro` 的 `writingEntries`
 - 站点信息：`src/data/site.ts`
 

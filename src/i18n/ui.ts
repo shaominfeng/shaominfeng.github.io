@@ -35,11 +35,11 @@ export function localePath(path: string, lang: Lang): string {
 const zh = {
   meta: {
     siteDescription:
-      'Allen Shao，全栈工程师，专注 AI Agent、云安全与开发者体验。3 年企业 AI 平台实践，写代码，也把踩过的坑写成系列与单篇长文。',
+      'Allen Shao，8 年全栈软件工程师，专注云安全、平台工程与 AI Agent。近年深耕企业 AI 平台与 Agent 工程化，写代码，也把踩过的坑写成系列与单篇长文。',
     role: '全栈工程师 · AI Agent 与云安全',
     aboutTitle: '关于',
     aboutDescription:
-      'Allen Shao，全栈工程师，专注 AI Agent、云安全与开发者体验。3 年企业 AI 平台实践。',
+      'Allen Shao，8 年全栈软件工程师，深耕云安全与微服务架构，近年专注企业 AI 平台与 Agent 工程化。',
     workTitle: '项目',
     workDescription: 'Allen Shao 的项目。项目内容整理中，先把位置留出来，完成后会陆续补上。',
     notFoundTitle: '页面不存在',
@@ -69,7 +69,7 @@ const zh = {
   },
   home: {
     label: 'Full-stack · AI Agent / 云安全',
-    intro: '全栈工程师，3 年企业 AI 平台实践。做平台，也写代码；把踩过的坑，写成系列与单篇长文。',
+    intro: '8 年全栈工程师，深耕云安全与平台工程，近年聚焦企业 AI 平台与 Agent 工程化。做平台，也写代码；把踩过的坑，写成系列与单篇长文。',
     focus: 'AI Agent · 云安全 · 平台工程',
     practiceTitle: '实践',
     practiceNote: '更多经历 →',
@@ -103,7 +103,7 @@ const zh = {
     headingA: '写代码，',
     headingB: '也写清楚。',
     intro:
-      '我是 Allen Shao，一名全栈工程师。过去三年，我在做一件事：把大模型从「演示」变成「可用的内部产品」。做平台，也写代码；做工程，也写复盘。',
+      '我是 Allen Shao，一名拥有 8 年经验的全栈软件工程师。早年长期深耕云安全与大规模微服务平台，近三年聚焦企业 AI 平台：把大模型从「演示」变成「可用的内部产品」。做平台，也写代码；做工程，也写复盘。',
     markSmall: 'ALLEN SHAO · 2026',
     sections: [
       {
@@ -116,6 +116,7 @@ const zh = {
       {
         title: '过去',
         paragraphs: [
+          '2018 年起从事全栈与云安全平台开发，长期负责大规模微服务、BFF 网关、多区域高可用与生产稳定性治理，沉淀了完整的工程底座。',
           '2023 年，从企业 AI 平台的 POC 开始，参与它从基础设施到服务化、再到生态化的过程。平台从几十个试用者走到 4,000+ 用户，我也从「接模型」走到「设计边界」。',
           '2026 年，把三年的观察写成系列《从对话到协作》；也把最近一年的 Agent 工作流写成单篇《工程师 Agentic Coding 的一天》。写作让我把很多模糊的直觉，变成了可以检验的判断。',
         ],
@@ -131,7 +132,7 @@ const zh = {
       { term: 'Base', detail: '中国 · 双语工作' },
       { term: 'Role', detail: '全栈工程师' },
       { term: 'Focus', detail: 'AI Agent / 云安全' },
-      { term: 'Experience', detail: '3 年 AI 平台' },
+      { term: 'Experience', detail: '8 年全栈 · 3 年 AI 平台' },
       { term: 'Writing', detail: '系列 + 单篇' },
       { term: 'Open to', detail: 'AI Agent / 平台工程' },
     ],
@@ -199,11 +200,11 @@ type Dict = typeof zh;
 const en: Dict = {
   meta: {
     siteDescription:
-      'Allen Shao — full-stack engineer working on AI agents, cloud security and developer experience. Three years of enterprise AI platform work; I write the code, and write up the sharp edges.',
+      'Allen Shao — full-stack software engineer with 8 years of experience in cloud security, platform engineering and AI agents. Recently focused on enterprise AI platforms and agent engineering; I write the code, and write up the sharp edges.',
     role: 'Full-stack engineer · AI agent & cloud security',
     aboutTitle: 'About',
     aboutDescription:
-      'Allen Shao, full-stack engineer focused on AI agents, cloud security and developer experience. Three years of enterprise AI platform practice.',
+      'Allen Shao, full-stack software engineer with 8 years of experience in cloud security and microservices, focused recently on enterprise AI platforms and agent engineering.',
     workTitle: 'Projects',
     workDescription:
       'Projects by Allen Shao. Write-ups are in progress — the slots are reserved and will fill in over time.',
@@ -234,7 +235,7 @@ const en: Dict = {
   },
   home: {
     label: 'Full-stack · AI agents / Cloud security',
-    intro: 'Full-stack engineer with three years of enterprise AI platform work. I build the platform and write the code, then turn the sharp edges into series and standalone essays.',
+    intro: 'Full-stack engineer with 8 years in cloud security and platform engineering, focused recently on enterprise AI platforms and agent engineering. I build the platform and write the code, then turn the sharp edges into series and standalone essays.',
     focus: 'AI agents · Cloud security · Platform engineering',
     practiceTitle: 'Practice',
     practiceNote: 'More experience →',
@@ -268,7 +269,7 @@ const en: Dict = {
     headingA: 'Write code.',
     headingB: 'Write it clearly.',
     intro:
-      'I am Allen Shao, a full-stack engineer. For the past three years I have been doing one thing: taking large models from “demo” to “usable internal product”. I build the platform, I write the code; I do the engineering, and I write the retrospectives.',
+      'I am Allen Shao, a full-stack software engineer with 8 years of experience. I spent years building cloud security platforms and large-scale microservices, and the past three focusing on enterprise AI platforms — taking large models from “demo” to “usable internal product”. I build the platform, I write the code; I do the engineering, and I write the retrospectives.',
     markSmall: 'ALLEN SHAO · 2026',
     sections: [
       {
@@ -281,6 +282,7 @@ const en: Dict = {
       {
         title: 'Then',
         paragraphs: [
+          'Since 2018 I have worked on full-stack and cloud security platforms — large-scale microservices, BFF gateways, multi-region high availability and production reliability.',
           'In 2023 I joined the POC of an enterprise AI platform, and stayed through its shift from infrastructure to service to ecosystem. The platform grew from a few dozen trial users to 4,000+, and I moved from “connecting models” to “designing boundaries”.',
           'In 2026 I wrote those three years down as the series “From Chat to Collaboration”. I also turned the past year of agent workflows into a standalone essay, “A Day of Agentic Coding”. Writing converts fuzzy intuition into claims that can be tested.',
         ],
@@ -296,7 +298,7 @@ const en: Dict = {
       { term: 'Base', detail: 'China · bilingual' },
       { term: 'Role', detail: 'Full-stack engineer' },
       { term: 'Focus', detail: 'AI agents / cloud security' },
-      { term: 'Experience', detail: '3 years, AI platform' },
+      { term: 'Experience', detail: '8 yrs full-stack · 3 yrs AI' },
       { term: 'Writing', detail: 'A series + essays' },
       { term: 'Open to', detail: 'AI agent / platform engineering' },
     ],

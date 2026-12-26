@@ -18,7 +18,7 @@ export const SITE = {
   blogRepo: 'https://github.com/shaominfeng/blog',
   aiHotUrl: SITE_URL + '/ai-hot-daily/',
   aiHotRepo: 'https://github.com/shaominfeng/ai-hot-daily',
-  updated: '2026.10',
+  updated: '2026.12',
 };
 
 /**
